@@ -1,0 +1,7 @@
+{
+  "name": "Copy of OTC Binary Sniper",
+  "description": "Analise profissional de gráficos OTC para opções binárias usando IA. Capture o gráfico e receba sinais de entrada em tempo real.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
